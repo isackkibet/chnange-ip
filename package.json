@@ -1,0 +1,16 @@
+{
+  "name": "wifi-antideplete",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "puppeteer": "^24.31.0"
+  }
+}
